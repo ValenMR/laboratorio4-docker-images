@@ -15,6 +15,7 @@ class DivideRequest(BaseModel):
         if value == 0:
             raise ValueError("Divisor cannot be zero")
         return value
-    
+
+
 class DivideResponse(WelcomeMessage):
     result: float = Field(..., title="Result of the division", example=5.0)

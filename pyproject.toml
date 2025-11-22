@@ -1,7 +1,7 @@
 [project]
 name = "laboratorio-4"
 version = "0.1.0"
-description = "Add your description here"
+description = "Laboratorio-4"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
